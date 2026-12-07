@@ -1,0 +1,141 @@
+{
+  "villa_commit": "f98c0ba17801c79e832b992796093320c94a83a8",
+  "device": "arm64",
+  "macos": "26.6.2",
+  "torch": "2.11.0",
+  "OMP_NUM_THREADS": 4,
+  "MKL_NUM_THREADS": 4,
+  "VECLIB_MAXIMUM_THREADS": 2,
+  "shape_zyx": [
+    17,
+    384,
+    384
+  ],
+  "batch_size": 1,
+  "num_workers": 0,
+  "peak_bytes": "macOS wait4 ru_maxrss, entire fresh CLI process",
+  "seconds": "wall time including startup and TIFF write",
+  "sha256": "decoded output TIFF pixels in row order, uint8",
+  "cases": [
+    {
+      "scroll": "PHerc. 139",
+      "checkpoint_sha256": "5d38ad83f373f7ddd299ac461e15e0c09e794900b56f9274e26eba1232808705",
+      "public_zyx_origin": [
+        6,
+        2944,
+        3968
+      ],
+      "input_uint8_sha256": "bbd129c531bfcc00a2a69cdb2dd49d386dc348625eea5b7b6316882919f31a94",
+      "runs": [
+        {
+          "mode": "stock",
+          "seconds": 2.758493582950905,
+          "peak_bytes": 5579440128,
+          "sha256": "8f21f527476d999b013109003cd70e1dbe689a3366f7f8d605887318e0a67854",
+          "min": 58,
+          "max": 135
+        },
+        {
+          "mode": "tiled",
+          "seconds": 1.7724113338626921,
+          "peak_bytes": 1953185792,
+          "sha256": "8f21f527476d999b013109003cd70e1dbe689a3366f7f8d605887318e0a67854",
+          "min": 58,
+          "max": 135
+        },
+        {
+          "mode": "tiled",
+          "seconds": 1.8052647500298917,
+          "peak_bytes": 1953169408,
+          "sha256": "8f21f527476d999b013109003cd70e1dbe689a3366f7f8d605887318e0a67854",
+          "min": 58,
+          "max": 135
+        },
+        {
+          "mode": "stock",
+          "seconds": 1.8343373339157552,
+          "peak_bytes": 5579390976,
+          "sha256": "8f21f527476d999b013109003cd70e1dbe689a3366f7f8d605887318e0a67854",
+          "min": 58,
+          "max": 135
+        },
+        {
+          "mode": "stock",
+          "seconds": 1.8279145420528948,
+          "peak_bytes": 5579276288,
+          "sha256": "8f21f527476d999b013109003cd70e1dbe689a3366f7f8d605887318e0a67854",
+          "min": 58,
+          "max": 135
+        },
+        {
+          "mode": "tiled",
+          "seconds": 1.7875152500346303,
+          "peak_bytes": 1953234944,
+          "sha256": "8f21f527476d999b013109003cd70e1dbe689a3366f7f8d605887318e0a67854",
+          "min": 58,
+          "max": 135
+        }
+      ]
+    },
+    {
+      "scroll": "PHerc. 841",
+      "checkpoint_sha256": "ea405417450abd8ace1b8ff79ebce3adb646c5e48ab95da46844d77efe984d8a",
+      "public_zyx_origin": [
+        6,
+        1664,
+        1920
+      ],
+      "input_uint8_sha256": "705cd0d3fc860daedce86fdcd7dd3a34eed3117ae1ec76656b29770dabb250af",
+      "runs": [
+        {
+          "mode": "stock",
+          "seconds": 1.8363897921517491,
+          "peak_bytes": 5440126976,
+          "sha256": "e5f69cbfe86f3b9eb4b44f5a707b507dee107e0858705d113b800d9859e44db5",
+          "min": 58,
+          "max": 131
+        },
+        {
+          "mode": "tiled",
+          "seconds": 1.8136554579250515,
+          "peak_bytes": 1814839296,
+          "sha256": "e5f69cbfe86f3b9eb4b44f5a707b507dee107e0858705d113b800d9859e44db5",
+          "min": 58,
+          "max": 131
+        },
+        {
+          "mode": "tiled",
+          "seconds": 1.7216443750075996,
+          "peak_bytes": 1814626304,
+          "sha256": "e5f69cbfe86f3b9eb4b44f5a707b507dee107e0858705d113b800d9859e44db5",
+          "min": 58,
+          "max": 131
+        },
+        {
+          "mode": "stock",
+          "seconds": 1.8165758328977972,
+          "peak_bytes": 5440126976,
+          "sha256": "e5f69cbfe86f3b9eb4b44f5a707b507dee107e0858705d113b800d9859e44db5",
+          "min": 58,
+          "max": 131
+        },
+        {
+          "mode": "stock",
+          "seconds": 1.8368833749555051,
+          "peak_bytes": 5440094208,
+          "sha256": "e5f69cbfe86f3b9eb4b44f5a707b507dee107e0858705d113b800d9859e44db5",
+          "min": 58,
+          "max": 131
+        },
+        {
+          "mode": "tiled",
+          "seconds": 1.8022176660597324,
+          "peak_bytes": 1814806528,
+          "sha256": "e5f69cbfe86f3b9eb4b44f5a707b507dee107e0858705d113b800d9859e44db5",
+          "min": 58,
+          "max": 131
+        }
+      ]
+    }
+  ]
+}
