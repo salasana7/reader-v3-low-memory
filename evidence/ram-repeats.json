@@ -1,0 +1,31 @@
+{
+  "stock": {
+    "runs": [
+      "packed-stock-audit.json",
+      "packed-stock-repeat2-audit.json",
+      "packed-stock-repeat3-audit.json"
+    ],
+    "peak_bytes": [
+      5773869056,
+      5942689792,
+      5943689216
+    ],
+    "median_bytes": 5942689792,
+    "max_float32_error": 0
+  },
+  "stock-slab": {
+    "runs": [
+      "packed-stock-slab-audit.json",
+      "packed-stock-slab-repeat2-audit.json",
+      "packed-stock-slab-repeat3-audit.json"
+    ],
+    "peak_bytes": [
+      2136326144,
+      2137047040,
+      2132131840
+    ],
+    "median_bytes": 2136326144,
+    "max_float32_error": 0.0
+  },
+  "reduction_fraction": 0.6405119198925873
+}

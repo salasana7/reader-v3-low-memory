@@ -1,0 +1,286 @@
+{
+  "identical_inputs_and_outputs": true,
+  "median": {
+    "stock": {
+      "peak_bytes": 5205901312,
+      "seconds": 0.741741499863565
+    },
+    "depth": {
+      "peak_bytes": 2069561344,
+      "seconds": 0.5990511670242995
+    },
+    "rows": {
+      "peak_bytes": 1695776768,
+      "seconds": 0.6444724160246551
+    }
+  },
+  "runs": {
+    "stock": [
+      {
+        "planes": 0,
+        "rows": null,
+        "origin_zyx": [
+          6,
+          2944,
+          3968
+        ],
+        "torch": "2.11.0",
+        "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+        "cpu_architecture": "arm64",
+        "threads": 4,
+        "peak_bytes": 5205901312,
+        "inference_seconds": 0.741741499863565,
+        "input_min": 0,
+        "input_max": 255,
+        "input_shape": [
+          17,
+          384,
+          384
+        ],
+        "input_dtype": "uint8",
+        "input_sha256": "bbd129c531bfcc00a2a69cdb2dd49d386dc348625eea5b7b6316882919f31a94",
+        "output_shape": [
+          384,
+          384
+        ],
+        "output_sha256": "c40454544a5615c58da0a008cffa03451ef1a78825bff97879a053670ce0ee83"
+      },
+      {
+        "planes": 0,
+        "rows": null,
+        "origin_zyx": [
+          6,
+          2944,
+          3968
+        ],
+        "torch": "2.11.0",
+        "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+        "cpu_architecture": "arm64",
+        "threads": 4,
+        "peak_bytes": 5205983232,
+        "inference_seconds": 0.9059350001625717,
+        "input_min": 0,
+        "input_max": 255,
+        "input_shape": [
+          17,
+          384,
+          384
+        ],
+        "input_dtype": "uint8",
+        "input_sha256": "bbd129c531bfcc00a2a69cdb2dd49d386dc348625eea5b7b6316882919f31a94",
+        "output_shape": [
+          384,
+          384
+        ],
+        "output_sha256": "c40454544a5615c58da0a008cffa03451ef1a78825bff97879a053670ce0ee83"
+      },
+      {
+        "planes": 0,
+        "rows": null,
+        "origin_zyx": [
+          6,
+          2944,
+          3968
+        ],
+        "torch": "2.11.0",
+        "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+        "cpu_architecture": "arm64",
+        "threads": 4,
+        "peak_bytes": 5205868544,
+        "inference_seconds": 0.689377416158095,
+        "input_min": 0,
+        "input_max": 255,
+        "input_shape": [
+          17,
+          384,
+          384
+        ],
+        "input_dtype": "uint8",
+        "input_sha256": "bbd129c531bfcc00a2a69cdb2dd49d386dc348625eea5b7b6316882919f31a94",
+        "output_shape": [
+          384,
+          384
+        ],
+        "output_sha256": "c40454544a5615c58da0a008cffa03451ef1a78825bff97879a053670ce0ee83"
+      }
+    ],
+    "depth": [
+      {
+        "planes": 2,
+        "rows": null,
+        "origin_zyx": [
+          6,
+          2944,
+          3968
+        ],
+        "torch": "2.11.0",
+        "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+        "cpu_architecture": "arm64",
+        "threads": 4,
+        "peak_bytes": 2069561344,
+        "inference_seconds": 0.5990511670242995,
+        "input_min": 0,
+        "input_max": 255,
+        "input_shape": [
+          17,
+          384,
+          384
+        ],
+        "input_dtype": "uint8",
+        "input_sha256": "bbd129c531bfcc00a2a69cdb2dd49d386dc348625eea5b7b6316882919f31a94",
+        "output_shape": [
+          384,
+          384
+        ],
+        "output_sha256": "c40454544a5615c58da0a008cffa03451ef1a78825bff97879a053670ce0ee83"
+      },
+      {
+        "planes": 2,
+        "rows": null,
+        "origin_zyx": [
+          6,
+          2944,
+          3968
+        ],
+        "torch": "2.11.0",
+        "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+        "cpu_architecture": "arm64",
+        "threads": 4,
+        "peak_bytes": 2069839872,
+        "inference_seconds": 0.6132511249743402,
+        "input_min": 0,
+        "input_max": 255,
+        "input_shape": [
+          17,
+          384,
+          384
+        ],
+        "input_dtype": "uint8",
+        "input_sha256": "bbd129c531bfcc00a2a69cdb2dd49d386dc348625eea5b7b6316882919f31a94",
+        "output_shape": [
+          384,
+          384
+        ],
+        "output_sha256": "c40454544a5615c58da0a008cffa03451ef1a78825bff97879a053670ce0ee83"
+      },
+      {
+        "planes": 2,
+        "rows": null,
+        "origin_zyx": [
+          6,
+          2944,
+          3968
+        ],
+        "torch": "2.11.0",
+        "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+        "cpu_architecture": "arm64",
+        "threads": 4,
+        "peak_bytes": 2069282816,
+        "inference_seconds": 0.5941695000510663,
+        "input_min": 0,
+        "input_max": 255,
+        "input_shape": [
+          17,
+          384,
+          384
+        ],
+        "input_dtype": "uint8",
+        "input_sha256": "bbd129c531bfcc00a2a69cdb2dd49d386dc348625eea5b7b6316882919f31a94",
+        "output_shape": [
+          384,
+          384
+        ],
+        "output_sha256": "c40454544a5615c58da0a008cffa03451ef1a78825bff97879a053670ce0ee83"
+      }
+    ],
+    "rows": [
+      {
+        "planes": 2,
+        "rows": 64,
+        "origin_zyx": [
+          6,
+          2944,
+          3968
+        ],
+        "torch": "2.11.0",
+        "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+        "cpu_architecture": "arm64",
+        "threads": 4,
+        "peak_bytes": 1695776768,
+        "inference_seconds": 0.6444724160246551,
+        "input_min": 0,
+        "input_max": 255,
+        "input_shape": [
+          17,
+          384,
+          384
+        ],
+        "input_dtype": "uint8",
+        "input_sha256": "bbd129c531bfcc00a2a69cdb2dd49d386dc348625eea5b7b6316882919f31a94",
+        "output_shape": [
+          384,
+          384
+        ],
+        "output_sha256": "c40454544a5615c58da0a008cffa03451ef1a78825bff97879a053670ce0ee83"
+      },
+      {
+        "planes": 2,
+        "rows": 64,
+        "origin_zyx": [
+          6,
+          2944,
+          3968
+        ],
+        "torch": "2.11.0",
+        "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+        "cpu_architecture": "arm64",
+        "threads": 4,
+        "peak_bytes": 1696022528,
+        "inference_seconds": 0.6078777918592095,
+        "input_min": 0,
+        "input_max": 255,
+        "input_shape": [
+          17,
+          384,
+          384
+        ],
+        "input_dtype": "uint8",
+        "input_sha256": "bbd129c531bfcc00a2a69cdb2dd49d386dc348625eea5b7b6316882919f31a94",
+        "output_shape": [
+          384,
+          384
+        ],
+        "output_sha256": "c40454544a5615c58da0a008cffa03451ef1a78825bff97879a053670ce0ee83"
+      },
+      {
+        "planes": 2,
+        "rows": 64,
+        "origin_zyx": [
+          6,
+          2944,
+          3968
+        ],
+        "torch": "2.11.0",
+        "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+        "cpu_architecture": "arm64",
+        "threads": 4,
+        "peak_bytes": 1695760384,
+        "inference_seconds": 0.6707295838277787,
+        "input_min": 0,
+        "input_max": 255,
+        "input_shape": [
+          17,
+          384,
+          384
+        ],
+        "input_dtype": "uint8",
+        "input_sha256": "bbd129c531bfcc00a2a69cdb2dd49d386dc348625eea5b7b6316882919f31a94",
+        "output_shape": [
+          384,
+          384
+        ],
+        "output_sha256": "c40454544a5615c58da0a008cffa03451ef1a78825bff97879a053670ce0ee83"
+      }
+    ]
+  }
+}

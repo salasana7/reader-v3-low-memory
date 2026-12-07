@@ -1,0 +1,42 @@
+{
+  "original-5": {
+    "reference_ink": 0.604304265438062,
+    "slab_ink": 0.604304265438062,
+    "ink_pixels": 53828,
+    "clean_pixels": 241763,
+    "absolute_logit_difference_max_after_f16": 0.0,
+    "changed_stored_pixels": 0,
+    "eligible": 295591,
+    "centerline_difference": 0.0
+  },
+  "original-6": {
+    "reference_ink": 0.24801775759597738,
+    "slab_ink": 0.24801775759597738,
+    "ink_pixels": 49623,
+    "clean_pixels": 496584,
+    "absolute_logit_difference_max_after_f16": 0.0,
+    "changed_stored_pixels": 0,
+    "eligible": 546207,
+    "centerline_difference": 0.0
+  },
+  "packed-5": {
+    "reference_ink": 0.6104555250055734,
+    "slab_ink": 0.6104555250055734,
+    "ink_pixels": 53828,
+    "clean_pixels": 241763,
+    "absolute_logit_difference_max_after_f16": 0.0,
+    "changed_stored_pixels": 0,
+    "eligible": 295591,
+    "centerline_difference": 0.0
+  },
+  "packed-6": {
+    "reference_ink": 0.23530544112129265,
+    "slab_ink": 0.23530544112129265,
+    "ink_pixels": 49623,
+    "clean_pixels": 496584,
+    "absolute_logit_difference_max_after_f16": 0.0,
+    "changed_stored_pixels": 0,
+    "eligible": 546207,
+    "centerline_difference": 0.0
+  }
+}

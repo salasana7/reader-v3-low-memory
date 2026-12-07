@@ -1,0 +1,22 @@
+{
+  "5": {
+    "shape": [
+      384,
+      1520
+    ],
+    "eligible": 295591,
+    "different_total": 0,
+    "different_eligible": 0,
+    "max_absolute": 0.0
+  },
+  "6": {
+    "shape": [
+      384,
+      2068
+    ],
+    "eligible": 546207,
+    "different_total": 0,
+    "different_eligible": 0,
+    "max_absolute": 0.0
+  }
+}

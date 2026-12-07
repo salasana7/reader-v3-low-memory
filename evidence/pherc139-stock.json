@@ -1,0 +1,28 @@
+{
+  "planes": 0,
+  "origin_zyx": [
+    6,
+    2944,
+    3968
+  ],
+  "torch": "2.11.0",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "cpu_architecture": "arm64",
+  "threads": 4,
+  "peak_bytes": 4670193664,
+  "inference_seconds": 2.328550749924034,
+  "input_min": 0,
+  "input_max": 255,
+  "input_shape": [
+    17,
+    384,
+    384
+  ],
+  "input_dtype": "uint8",
+  "input_sha256": "bbd129c531bfcc00a2a69cdb2dd49d386dc348625eea5b7b6316882919f31a94",
+  "output_shape": [
+    384,
+    384
+  ],
+  "output_sha256": "c40454544a5615c58da0a008cffa03451ef1a78825bff97879a053670ce0ee83"
+}

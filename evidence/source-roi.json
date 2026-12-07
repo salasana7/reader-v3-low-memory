@@ -1,0 +1,24 @@
+{
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260112000000-w043_2026011217/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+  "origin": [
+    6,
+    2944,
+    3968
+  ],
+  "shape": [
+    17,
+    384,
+    384
+  ],
+  "chunks": {
+    "0/0/23/31": "dc812c25018e2f3701422b0cd38eaa37ee9f3ba456409a2c4be36acb19102727",
+    "0/0/23/32": "1a6082303626cd1ba6ec391fe6e61630e92c760301716f8b80422d4d92db33a9",
+    "0/0/23/33": "d1f1d76c74ceba495a089b9226c012af0eb9a46772e6cab7d40af7028c5bac02",
+    "0/0/24/31": "4aba111af20f6efc86200d9a9f076bccafe166bcda7a978f597f74b40eb97034",
+    "0/0/24/32": "01a9533d9d85495bc401cfdee4a60882883ef2f4f103a425b6cfe13ef1151ccc",
+    "0/0/24/33": "3bc9bfd7e06626e965854abdb8d65e69e29f8bb6db52c52cec9131dc825f737b",
+    "0/0/25/31": "8035588cadd07923327487a186f1f6046cfd6746542c1abdf0ae1bf886d50a53",
+    "0/0/25/32": "21c5117ae4b212e60bf01135fd310e606d3bb4e635329c235298a6ab6aee00e5",
+    "0/0/25/33": "e351206fae225c993f7b4fbdd19f51740cdb49fc2b601d7c88d028f4806d25b5"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/segments/20260220213127-w00/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/",
+  "public_array": "0",
+  "public_origin_zyx": [
+    6,
+    1664,
+    1920
+  ],
+  "crop_shape_zyx": [
+    17,
+    384,
+    384
+  ],
+  "working_zarr_origin_zyx": [
+    0,
+    0,
+    0
+  ],
+  "selection": "Choose the 384-square crop on the 128-pixel grid nearest the image center with nonzero central-plane CT at every pixel. Selection uses CT only.",
+  "checkpoint_sha256": "ea405417450abd8ace1b8ff79ebce3adb646c5e48ab95da46844d77efe984d8a",
+  "checkpoint": "https://huggingface.co/domenicor046/reader-v3/blob/main/reader-v3.pth",
+  "test": "Use the unchanged benchmark_roi.py, four CPU threads, three fresh processes per mode in rotating order. Compare input and output SHA-256 across all nine runs on this previously withheld scroll. Exact equality and lower peak process memory are required."
+}
