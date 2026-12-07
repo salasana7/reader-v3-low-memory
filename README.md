@@ -1,6 +1,8 @@
 # Reader V3 with less CPU memory
 
-Domenico Russo developed Reader V3 to detect ink in X-ray scans of the Herculaneum scrolls. Jeff and David Chen adapted it for scroll PHerc. 846A. On an Apple Silicon Mac, tiling cut peak memory for their version from **5.89 GB to 1.70 GB**. Every ink score matched bit for bit on six patches and two complete scan strips. [Russo’s model](https://github.com/DomRusso2/reader-v3) · [Jeff and David Chen’s adaptation](https://github.com/jeff-j-chen/HercUeNet)
+This patch reduces the RAM needed to run Reader V3, an ink detector for X-ray scans of the Herculaneum scrolls. On an Apple Silicon Mac, it cut peak RAM from **5.89 GB to 1.70 GB** for the PHerc. 846A version. Every ink score matched the unmodified model bit for bit on six patches and two full scan strips.
+
+Domenico Russo developed Reader V3. Jeff and David Chen fine-tuned it for PHerc. 846A. [Original model](https://github.com/DomRusso2/reader-v3) · [PHerc. 846A adaptation](https://github.com/jeff-j-chen/HercUeNet)
 
 ## Use it
 
