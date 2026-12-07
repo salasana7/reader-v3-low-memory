@@ -1,6 +1,8 @@
 # Lower-memory V3 ink detection
 
-Run the Chens' released V3 detector with its original weights and patch size using a smaller CPU working set. In three fresh processes per implementation on Apple Silicon, the row-tiled implementation reduced median peak process memory by **71.1%**. The six-patch readings matched the original at every bit, as did both complete test strips. [All six-patch measurements and hashes](evidence/row-tiled-repeats.json) · [Complete-strip comparisons](evidence/row-tiled-full-maps.json) · [Frozen experiment design](evidence/row-tile-protocol.md)
+This code uses less memory to run Reader V3, an ink detector for X-ray scans of the Herculaneum scrolls. Domenico Russo developed Reader V3, and Jeff and David Chen adapted it for their prize-winning work on scroll PHerc. 846A. [Original model](https://github.com/DomRusso2/reader-v3) · [Prize announcement](https://scrollprize.substack.com/p/both-halves-of-pherc-846-give-up)
+
+On an Apple Silicon Mac, our implementation ran Jeff and David Chen’s version with **71.1% less peak CPU memory** (5.89 GB down to 1.70 GB) using the same weights and patch size. Every ink score matched the original implementation bit for bit on six test patches and two complete scan strips. [All six-patch measurements and hashes](evidence/row-tiled-repeats.json) · [Complete-strip comparisons](evidence/row-tiled-full-maps.json) · [Frozen experiment design](evidence/row-tile-protocol.md)
 
 | Implementation | Median peak process RAM | Median time for six forward passes |
 |---|---:|---:|
